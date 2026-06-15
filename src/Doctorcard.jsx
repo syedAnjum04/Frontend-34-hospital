@@ -15,6 +15,7 @@ export default function Doctorcard(props) {
               <button onClick={()=>navigate(`/doctors/${props.id}`)}>View</button>
               <button onClick={()=>navigate(`/edit/${props.id}`)}>Edit</button>
               <button onClick={()=>{props.deleteDoctor(props.id)}}>Delete</button>
+              <button onClick={()=>navigate(`/add-doctor`)}>Add Doctor</button>
             </div>
   )
 }
